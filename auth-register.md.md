@@ -1,10 +1,11 @@
 # registration api
 
-**description:**
+## description
 
 Registration is not required for playing, but registration gives you possibility to watch your old games and many another things in future.
 If you sent valid email, you will get mail for [verification](auth-verification) your email address.
 
+## api
 **url:** /auth/register
 
 **method:** POST
