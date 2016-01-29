@@ -1,7 +1,7 @@
 # API
 
 any response has 'rc' element, for examples:
-```
+```json
 # success
 {
     "rc": true,
@@ -19,19 +19,19 @@ all failure request has 'error' element with description of fail
 ## applications
 
 ### main
-- [welcome](main-welcome.md)
+- [welcome](main-welcome)
 
 ### auth
-- [registration](auth-register.md)
-- [verification](auth-verification.md)
-- [login](auth-login.md)
-- [logout](auth-logout.md)
+- [registration](auth-register)
+- [verification](auth-verification)
+- [login](auth-login)
+- [logout](auth-logout)
  
 ### game
-- [types](game-types.md)
-- [new game](game-new.md)
-- [game info](game-info.md)
-- [do move](game-move.md)
-- [draw](game-draw.md)
-- [resign](game-resign.md)
-- [moves list](game-moves.md)
+- [types](game-types)
+- [new game](game-new)
+- [game info](game-info)
+- [do move](game-move)
+- [draw](game-draw)
+- [resign](game-resign)
+- [moves list](game-moves)

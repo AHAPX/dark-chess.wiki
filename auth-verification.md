@@ -1,8 +1,6 @@
 # verification api
-
 ## description
-
-Verification is required to confirm your email address. This feature is for future, not usable for a while. You may request verification email not often than once in 10 minutes (`config.VERIFICATION_PERIOD`).
+Verification is required to confirm your email address after [registration](auth-register). This feature is for future, not usable for a while. You may request verification email not often than once in 10 minutes (`config.VERIFICATION_PERIOD`).
 
 ## api
 ### request verification email
@@ -11,7 +9,7 @@ Verification is required to confirm your email address. This feature is for futu
 **method:** GET
 
 **response:**
-```
+```json
 {
   "rc": true
 }
@@ -23,15 +21,8 @@ Verification is required to confirm your email address. This feature is for futu
 **method:** GET
 
 **response:**
-```
+```json
 {
   "rc": true
-}
-```
-or
-```
-{
-  "error": "token not found",
-  "rc": false
 }
 ```

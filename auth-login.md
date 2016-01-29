@@ -12,7 +12,7 @@ Response has cookie with auth token for browsers, but you can use auth token fro
 - password (required)
 
 **response:**
-```
+```json
 {
   "auth": "4c3b84b24b04430ead628f1608e79da9",
   "rc": true
