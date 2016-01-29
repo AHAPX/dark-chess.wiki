@@ -4,6 +4,7 @@ Game could be 3 types:
 - no limit - there is no any time limits for move or game
 - slow - every player must do each move in time period, game could be very long
 - fast - every player has time for full game
+
 You should use response data to [start new game](game-new)
 
 ## api
