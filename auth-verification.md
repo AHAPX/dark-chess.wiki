@@ -1,6 +1,6 @@
 # verification api
 
-## description:
+## description
 
 Verification is required to confirm your email address. This feature is for future, not usable for a while. You may request verification email not often than once in 10 minutes (`config.VERIFICATION_PERIOD`).
 
