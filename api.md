@@ -19,19 +19,19 @@ all failure request has 'error' element with description of fail
 ## applications
 
 ### main
-- [welcome](main_welcome.md)
+- [welcome](main-welcome.md)
 
 ### auth
-- [registration](auth_register.md)
-- [verification](auth_verification.md)
-- [login](auth_login.md)
-- [logout](auth_logout.md)
+- [registration](auth-register.md)
+- [verification](auth-verification.md)
+- [login](auth-login.md)
+- [logout](auth-logout.md)
  
 ### game
-- [types](game_types.md)
-- [new game](game_new.md)
-- [game info](game_info.md)
-- [do move](game_move.md)
-- [draw](game_draw.md)
-- [resign](game_resign.md)
-- [moves list](game_moves.md)
+- [types](game-types.md)
+- [new game](game-new.md)
+- [game info](game-info.md)
+- [do move](game-move.md)
+- [draw](game-draw.md)
+- [resign](game-resign.md)
+- [moves list](game-moves.md)
