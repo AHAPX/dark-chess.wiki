@@ -1,7 +1,9 @@
 # new game api
 ## description
-Read [types api](game-types) first. If you got response like in first example, you have to wait when someone starts new game with the same type and the same time limit or any limits. You should use game token as tag to subscribe to [websocket](websocket)
-server events. Or you can get [game info](game-info) manually.
+Read [types api](game-types) first.
+If you got response like in first example, you have to wait when someone starts new game with the same type and the same time limit or any limits.
+You can use game token as tag to subscribe to [websocket](websocket).
+Or you can get [game info](game-info) manually.
 
 ## api
 **url:** /game/new
