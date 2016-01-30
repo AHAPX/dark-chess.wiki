@@ -37,6 +37,7 @@ or
   },
   "time_left": 600,
   "enemy_time_left": 600,
+  "next_turn": "white",
   "rc": true
 }
 ```
