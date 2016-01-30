@@ -2,6 +2,9 @@
 
 dark-chess has owned websocket service, which can be used to get game events immidiately.
 
+## connect
+Send "ping" to websocket and you will receive "pong" in answer if connection is fine
+
 ## subscribe
 When you established connection to websocket you should subscribe events using game token as tag, i.e.
 ```json
