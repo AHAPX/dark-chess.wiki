@@ -1,6 +1,6 @@
 # API
 
-any response has 'rc' element, for examples:
+Any response has 'rc' element, for examples:
 ```json
 # success
 {
@@ -14,7 +14,9 @@ any response has 'rc' element, for examples:
     "error": "wrong move"
 }
 ```
-all failure request has 'error' element with description of fail
+All failure request has 'error' element with description of fail.
+
+[Game constants description](data)
 
 ## applications
 
