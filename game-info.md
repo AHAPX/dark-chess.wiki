@@ -1,7 +1,7 @@
 # game info api
 ## description
 When you [started game](game-new), you can request game status using game token. Response consists:
-- board - dictionary of visible cells. cell is empty if it equals {}, otherwise is has [description of figure](data#figure)
+- board - dictionary of visible cells. cell is empty if it equals {}, otherwise is has [description of figure](data#figures)
 - started_at - datetime of started game
 - ended_at - datetime of ended game, null if game is not ended
 - time_left - how many seconds you have for game or move
