@@ -16,7 +16,8 @@ Any response has 'rc' element, for examples:
 ```
 All failure request has 'error' element with description of fail.
 
-[Game constants description](data)
+- [game constants](data)
+- [websocket api](websocket)
 
 ## applications
 
