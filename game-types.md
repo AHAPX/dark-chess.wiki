@@ -1,6 +1,6 @@
 # game types api 
 ## description
-Read [about types](data#types). Use response data to [start new game](game-new)
+Read [about types](data#types-of-games). Use response data to [start new game](game-new)
 
 ## api
 **url:** /game/types/
