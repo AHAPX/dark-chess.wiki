@@ -4,7 +4,7 @@ Format of move argument must be like "e2-e4". If you want to do castling, you sh
 Successful response has the same format with [game info](game-info)
 
 ## api
-**url:** /game/\<token\>/move
+**url:** /v1/game/\<token\>/move
 
 **method:** POST
 

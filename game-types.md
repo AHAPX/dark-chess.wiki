@@ -3,7 +3,7 @@
 Read [about types](data#types-of-games). Use response data to [start new game](game-new)
 
 ## api
-**url:** /game/types/
+**url:** /v1/game/types/
 
 **method:** GET
 

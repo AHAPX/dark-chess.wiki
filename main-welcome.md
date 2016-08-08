@@ -3,7 +3,7 @@
 Just welcome url, could be used for ping
 
 ## api
-**url:** /
+**url:** /v1/
 
 **method:** GET
 

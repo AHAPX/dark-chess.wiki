@@ -5,7 +5,7 @@ If you sent valid email, you will get mail for [verification](auth-verification)
 After registration you should [login](auth-login)
 
 ## api
-**url:** /auth/register
+**url:** /v1/auth/register
 
 **method:** POST
 

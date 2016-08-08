@@ -3,7 +3,7 @@
 Each player can resign in any time.
 
 ## api
-**url:** /game/\<token\>/resign
+**url:** /v1/game/\<token\>/resign
 
 **method:** GET
 

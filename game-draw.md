@@ -11,7 +11,7 @@ Player can cancel his request of draw if he [refuse draw](#refuse).
 
 ## api
 ### request and accept
-**url:** /game/\<token\>/draw/accept
+**url:** /v1/game/\<token\>/draw/accept
 
 **method:** GET
 
@@ -30,7 +30,7 @@ or
 ```
 
 ### refuse
-**url:** /game/\<token\>/draw/refuse
+**url:** /v1/game/\<token\>/draw/refuse
 
 **method:** GET
 

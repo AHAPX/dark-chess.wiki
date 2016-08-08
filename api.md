@@ -27,14 +27,17 @@ All failure request has 'error' element with description of fail.
 ### auth
 - [registration](auth-register)
 - [verification](auth-verification)
+- [recovery password](auth-recover)
 - [login](auth-login)
 - [logout](auth-logout)
  
 ### game
 - [types](game-types)
 - [new game](game-new)
+- [private game](game-invite)
 - [game info](game-info)
 - [do move](game-move)
 - [draw](game-draw)
 - [resign](game-resign)
 - [moves list](game-moves)
+- [active games](game-active)

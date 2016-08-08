@@ -12,7 +12,7 @@ Not ended game is invisible for everyone except players.
 
 
 ## api
-**url:** /game/\<token\>/info
+**url:** /v1/game/\<token\>/info
 
 **method:** GET
 

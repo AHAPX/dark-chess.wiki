@@ -3,7 +3,7 @@
 Response has array of moves, each move format is like "Ke1-e2", short castling is "0-0", long castling is "0-0-0".
 
 ## api
-**url:** /game/\<token\>/moves
+**url:** /v1/game/\<token\>/moves
 
 **method:** GET
 

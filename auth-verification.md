@@ -4,7 +4,7 @@ Verification is required to confirm your email address after [registration](auth
 
 ## api
 ### request verification email
-**url:** /auth/verification/
+**url:** /v1/auth/verification/
 
 **method:** GET
 
@@ -14,9 +14,10 @@ Verification is required to confirm your email address after [registration](auth
   "rc": true
 }
 ```
+You will receive email with secret token.
 
 ### confirm verification
-**url:** /auth/verification/\<token\>
+**url:** /v1/auth/verification/\<token\>
 
 **method:** GET
 

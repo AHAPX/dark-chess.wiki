@@ -3,7 +3,7 @@
 You can logout only if your are [logged](auth-login).
 
 ## api
-**url:** /auth/logout/
+**url:** /v1/auth/logout/
 
 **method:** GET
 

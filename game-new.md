@@ -6,7 +6,7 @@ You can use game token as tag to subscribe to [websocket](websocket).
 Or you can get [game info](game-info) manually.
 
 ## api
-**url:** /game/new
+**url:** /v1/game/new
 
 **method:** POST
 
