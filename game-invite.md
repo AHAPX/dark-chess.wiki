@@ -16,7 +16,7 @@ If you'd like to play with your friend, you can create private game and send you
 ```json
 {
   "game": "bbaq4hi9s6",
-  "invite": "dfasj4wyew".
+  "invite": "dfasj4wyew",
   "rc": true
 }
 ```
