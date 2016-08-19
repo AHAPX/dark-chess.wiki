@@ -4,7 +4,7 @@ If you registered with email you can reset your password.
 
 ## api
 ### get reset token
-**url:** /v1/auth/reset/
+**url:** /v1/auth/reset
 
 **method:** POST
 

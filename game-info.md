@@ -1,7 +1,7 @@
 # game info api
 ## description
 When you [started game](game-new), you can request game status using game token. Response consists:
-- board - dictionary of visible cells. cell is empty if it equals {}, otherwise is has [description of figure](data#figures)
+- board - dictionary of visible cells. cell is empty if it equals {}, otherwise is has [description of figure](data#figures) and list of killed figures in cuts
 - started_at - datetime of started game
 - ended_at - datetime of ended game, null if game is not ended
 - time_left - how many seconds you have for game or move
@@ -29,7 +29,8 @@ Not ended game is invisible for everyone except players.
         "position": "e8",
         "color": "black",
         "moves": ["d7", "f7", "f8", "d8", "e7"]
-    }
+    },
+    "cuts": [{"color": "white", "kind": "pawn"}],
   },
   "time_left": 600,
   "enemy_time_left": 600,

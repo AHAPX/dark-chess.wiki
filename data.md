@@ -55,11 +55,11 @@ no limits, no periods
 |  3d  |    3 days   |
 |  7d  |    7 days   |
 |  15d |   15 days   |
+|  30d |   30 days   |
 
 ### fast
 | code | description |
 |:----:|:-----------:|
-|  1m  |   1 minute  |
 |  5m  |  5 minutes  |
 |  10m |  10 minutes |
 |  30m |  30 minutes |

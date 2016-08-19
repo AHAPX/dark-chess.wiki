@@ -9,7 +9,7 @@ Successful response has the same format with [game info](game-info)
 **method:** POST
 
 **arguments:**
-- move (required)
+- move (required, i.e. "e2-e4")
 
 **response:**
 ```json

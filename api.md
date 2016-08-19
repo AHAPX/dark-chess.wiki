@@ -40,4 +40,4 @@ All failure request has 'error' element with description of fail.
 - [draw](game-draw)
 - [resign](game-resign)
 - [moves list](game-moves)
-- [active games](game-active)
+- [games](game-games)
