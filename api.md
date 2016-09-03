@@ -41,3 +41,6 @@ All failure request has 'error' element with description of fail.
 - [resign](game-resign)
 - [moves list](game-moves)
 - [games](game-games)
+
+### chat
+- [messages](chat-messages)
