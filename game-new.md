@@ -1,11 +1,12 @@
 # new game api
 ## description
 Read [types api](game-types) first.
-If you got response like in first example, you have to wait when someone starts new game with the same type and the same time limit or any limits.
-You can use game token as tag to subscribe to [websocket](websocket).
+You should get game token in response.
+You can use this token as tag to subscribe to [websocket](websocket).
 Or you can get [game info](game-info) manually.
 
 ## api
+### send new game request
 **url:** /v1/game/new
 
 **method:** POST
@@ -21,7 +22,33 @@ Or you can get [game info](game-info) manually.
   "rc": true
 }
 ```
-or
+
+### get list of waited game requests (hides your own requests if you are logged in)
+**method:** GET
+
+**response:**
+```json
+{
+  "games": [
+    {
+      "date_created": "2017-07-08T09:50:44.111264",
+      "id": 7,
+      "limit": 259200,
+      "type": "slow",
+      "user": null
+    }
+  ],
+  "rc": true
+}
+```
+Use **id** to accept game
+
+### accept the game
+**url:** /v1/game/new/<gameID>
+
+**method:** POST
+
+**response:**
 ```json
 {
   "game": "bbaq4hi9s6",
