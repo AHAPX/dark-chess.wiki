@@ -23,7 +23,9 @@ Or you can get [game info](game-info) manually.
 }
 ```
 
-### get list of waited game requests (hides your own requests if you are logged in)
+### get list of waited game requests
+it hides your own requests if you are logged in
+
 **method:** GET
 
 **response:**
@@ -44,7 +46,7 @@ Or you can get [game info](game-info) manually.
 Use **id** to accept game
 
 ### accept the game
-**url:** /v1/game/new/<gameID>
+**url:** /v1/game/new/{gameID}
 
 **method:** POST
 
