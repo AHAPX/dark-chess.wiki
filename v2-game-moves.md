@@ -2,7 +2,7 @@
 ## description
 Get response has array of moves, each move format is like "Ke1-e2", short castling is "0-0", long castling is "0-0-0".
 Format of move argument must be like "e2-e4". If you want to do castling, you should send "e1-g1", but no "0-0".
-Successful response has the same format with [game info](game-info)
+Successful response has the same format with [game info](v2-game-info)
 
 ## api
 **url:** /v2/game/\<token\>/moves/
