@@ -19,21 +19,21 @@ Read [game constants](data) page first
 - [welcome](v2-main-welcome)
 
 ### auth
-- [registration](auth-register)
-- [verification](auth-verification)
-- [recovery password](auth-recover)
-- [login](auth-login)
-- [logout](auth-logout)
+- [registration](v2-auth-register)
+- [verification](v2-auth-verification)
+- [recovery password](v2-auth-recover)
+- [login](v2-auth-login)
+- [logout](v2-auth-logout)
  
 ### game
-- [types](game-types)
-- [new game](game-new)
-- [private game](game-invite)
-- [game info](game-info)
-- [moves](game-moves)
-- [draw](game-draw)
-- [resign](game-resign)
-- [games](game-games)
+- [types](v2-game-types)
+- [new game](v2-game-new)
+- [private game](v2-game-invite)
+- [game info](v2-game-info)
+- [moves](v2-game-moves)
+- [draw](v2-game-draw)
+- [resign](v2-game-resign)
+- [games](v2-game-games)
 
 ### chat
-- [messages](chat-messages)
+- [messages](v2-chat-messages)

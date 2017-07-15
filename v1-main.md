@@ -25,22 +25,22 @@ All failure request has 'error' element with description of fail.
 - [welcome](v1-main-welcome)
 
 ### auth
-- [registration](auth-register)
-- [verification](auth-verification)
-- [recovery password](auth-recover)
-- [login](auth-login)
-- [logout](auth-logout)
+- [registration](v1-auth-register)
+- [verification](v1-auth-verification)
+- [recovery password](v1-auth-recover)
+- [login](v1-auth-login)
+- [logout](v1-auth-logout)
  
 ### game
-- [types](game-types)
-- [new game](game-new)
-- [private game](game-invite)
-- [game info](game-info)
-- [do move](game-move)
-- [draw](game-draw)
-- [resign](game-resign)
-- [moves list](game-moves)
-- [games](game-games)
+- [types](v1-game-types)
+- [new game](v1-game-new)
+- [private game](v1-game-invite)
+- [game info](v1-game-info)
+- [do move](v1-game-move)
+- [draw](v1-game-draw)
+- [resign](v1-game-resign)
+- [moves list](v1-game-moves)
+- [games](v1-game-games)
 
 ### chat
-- [messages](chat-messages)
+- [messages](v1-chat-messages)
