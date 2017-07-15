@@ -1,6 +1,6 @@
 # game info api
 ## description
-When you [started game](game-new), you can request game status using game token. Response consists:
+When you [started game](v2-game-new), you can request game status using game token. Response consists:
 - board - dictionary of visible cells. cell is empty if it equals {}, otherwise is has [description of figure](data#figures) and list of killed figures in cuts
 - started_at - datetime of started game
 - ended_at - datetime of ended game, null if game is not ended
