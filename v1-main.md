@@ -1,22 +1,28 @@
 # API
 
-Every response can have http status codes:
+Any response has 'rc' element, for examples:
+```json
+# success
+{
+    "rc": true,
+    "message": "welcome to dark-chess"
+}
 
-- 200 request success, return data in json format
-- 400 bad request, returns text of error
-- 401 you have to be logged in to commit action
-- 403 actoin is forbidden
-- 404 object not found
-- 500 critical server error
+# failure
+{
+    "rc": false,
+    "error": "wrong move"
+}
+```
+All failure request has 'error' element with description of fail.
 
-> **please raise issue if you get 500 code**
-
-Read [game constants](data) page first
+- [game constants](data)
+- [websocket api](websocket)
 
 ## applications
 
 ### main
-- [welcome](main-welcome)
+- [welcome](v1-main-welcome)
 
 ### auth
 - [registration](auth-register)
@@ -30,9 +36,10 @@ Read [game constants](data) page first
 - [new game](game-new)
 - [private game](game-invite)
 - [game info](game-info)
-- [moves](game-moves)
+- [do move](game-move)
 - [draw](game-draw)
 - [resign](game-resign)
+- [moves list](game-moves)
 - [games](game-games)
 
 ### chat
