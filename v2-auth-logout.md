@@ -1,6 +1,6 @@
 # logout api
 ## description
-You can logout only if your are [logged](auth-login).
+You can logout only if your are [logged](v2-auth-login).
 
 ## api
 **url:** /v2/auth/logout/
