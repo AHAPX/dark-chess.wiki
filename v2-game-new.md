@@ -1,9 +1,9 @@
 # new game api
 ## description
-Read [types api](game-types) first.
+Read [types api](v2-game-types) first.
 You should get game token in response.
 You can use this token as tag to subscribe to [websocket](websocket).
-Or you can get [game info](game-info) manually.
+Or you can get [game info](v2-game-info) manually.
 
 ## api
 ### send new game request
