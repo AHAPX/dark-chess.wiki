@@ -1,0 +1,22 @@
+# recovery password api
+## description
+If you registered with email you can reset your password.
+
+## api
+### get reset token
+**url:** /v2/auth/reset/
+
+**method:** POST
+
+**arguments:**
+- email (required) 
+
+You will receive email with secret token.
+
+### set new password
+**url:** /v2/auth/recover/\<token\>/
+
+**method:** POST
+
+**arguments:**
+- password (required)
